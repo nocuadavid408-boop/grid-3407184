@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid-container{
+   width: 80%;
+   height: 500px;
+   background-color: #ccc;
+   border: 2px solid #000;
+   
+   /*estilos de posicionamiento*/
+    display: grid;/*convierte en un contenedor en una reja*/
+    grid-template-columns: minmax(100px,300px) 200px 200px;
+
+
+  
+}
+
+.grid-item{
+    background-color: rgb(241, 234, 234);
+    border: 1px dashed #000;
+}
+
